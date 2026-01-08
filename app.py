@@ -3,8 +3,8 @@ from flask import Flask, jsonify, request
 app = Flask(__name__)
 
 inventory = {
-    "SKU001": {"name": "Laptop", "stock": 10},
-    "SKU002": {"name": "Mouse", "stock": 50},
+    "SKU001": {"name": "Laptop", "stock": 5},
+    "SKU002": {"name": "Mouse", "stock": 30},
     "SKU003": {"name": "Keyboard", "stock": 25}
 }
 
